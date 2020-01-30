@@ -1,0 +1,6 @@
+- Flexible Config Builder with properties file
+- Mail Builder
+- Send Mail Simple and File-attached emails
+- Multiple receivers support
+- CC and BCC support
+- Gmail Mail Builder 
